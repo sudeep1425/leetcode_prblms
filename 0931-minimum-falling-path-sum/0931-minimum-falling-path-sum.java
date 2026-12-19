@@ -13,10 +13,10 @@ class Solution {
                 // int up = 0;
                 int left =Integer.MAX_VALUE;
                 int right =Integer.MAX_VALUE;
-                if(i==0&&j==0){
-                    temp[0] = matrix[0][0];
-                    continue;
-                }
+                // if(i==0&&j==0){
+                //     temp[0] = matrix[0][0];
+                //     continue;
+                // }
                 int up = matrix[i][j]+dp[j];
                 if(j>0)left = matrix[i][j]+dp[j-1];
                 if(j<m-1) right = matrix[i][j]+ dp[j+1];
