@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/sudeep1425/leetcode_prblms/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/0213-house-robber-ii) |
 | [0931-minimum-falling-path-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0931-minimum-falling-path-sum) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sudeep1425/leetcode_prblms/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -51,4 +52,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/0063-unique-paths-ii) |
 | [0931-minimum-falling-path-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0931-minimum-falling-path-sum) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sudeep1425/leetcode_prblms/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## String
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sudeep1425/leetcode_prblms/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
