@@ -1,18 +1,19 @@
 class Solution {
     public int cherryPickup(int[][] grid) {
         int n = grid.length,m = grid[0].length;
-        int dp[][][] = new int[n+1][m+1][m+1];
+        int dp[][] = new int[m+1][m+1];
         for(int i=0;i<m;i++){
             for(int j = 0;j<m;j++){
                 if(i==j){
-                    dp[n-1][i][j] = grid[n-1][i];
+                    dp[i][j] = grid[n-1][i];
                 }else{
-                    dp[n-1][i][j] = grid[n-1][i]+grid[n-1][j];
+                    dp[i][j] = grid[n-1][i]+grid[n-1][j];
                 }
             }
         }
 
         for(int i=n-2;i>=0;i--){
+            int temp[][] = new int[m+1][m+1];
             for(int j1 =0;j1<m;j1++){
                 for(int j2 = 0;j2<m;j2++){
                     int maxi =Integer.MIN_VALUE;
@@ -26,16 +27,16 @@ class Solution {
                                 }else{
                                     value = grid[i][j1]+grid[i][j2];
                                 }
-                                value += dp[i+1][nj1][nj2];
+                                value += dp[nj1][nj2];
                                 maxi = Math.max(maxi,value);
                             }
                         }
                     }
-                    dp[i][j1][j2] = maxi;
+                    temp[j1][j2] = maxi;
                 }
             }
+            dp = temp;
         }
-        return dp[0][0][m-1];
+        return dp[0][m-1];
     }
-
 }
