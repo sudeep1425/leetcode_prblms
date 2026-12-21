@@ -10,26 +10,25 @@ class Solution {
     }
     
 
-    static boolean f(int[] a,int k){
-        int n = a.length;
-        boolean dp[] = new boolean[k+1];
-        dp[0] = true;
-        if(a[0]<=k){
-            dp[a[0]] = true;
+    static boolean f(int[] arr,int target){
+        int n = arr.length;
+        boolean[][] dp = new boolean[n+1][target+1];
+        for(int i=0;i<n;i++){
+            dp[i][0] = true;
         }
-        for(int i=1;i<n;i++){
-            boolean temp[] = new boolean[k+1];
-            temp[0] = true;
-            for(int j= 1;j<=k;j++){
+        if(arr[0]<=target){
+            dp[0][arr[0]]=true;
+        }
+        for(int i = 1;i<n;i++){
+            for(int j = 1;j<=target;j++){
+                boolean untake = dp[i-1][j];
                 boolean take = false;
-                boolean untake = dp[j];
-                if(a[i]<=j){
-                    take = dp[j-a[i]];
+                if(arr[i]<=j){
+                    take = dp[i-1][j-arr[i]];
                 }
-                temp[j] = take||untake;
+                dp[i][j] = take||untake;
             }
-            dp = temp;
         }
-        return dp[k];
+        return dp[n-1][target];
     }
 }
