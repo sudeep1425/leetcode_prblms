@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/sudeep1425/leetcode_prblms/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/sudeep1425/leetcode_prblms/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/0213-house-robber-ii) |
+| [0416-partition-equal-subset-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0416-partition-equal-subset-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0931-minimum-falling-path-sum) |
 | [1463-cherry-pickup-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/1463-cherry-pickup-ii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sudeep1425/leetcode_prblms/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/sudeep1425/leetcode_prblms/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/sudeep1425/leetcode_prblms/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/0213-house-robber-ii) |
+| [0416-partition-equal-subset-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/sudeep1425/leetcode_prblms/tree/master/0509-fibonacci-number) |
 | [0931-minimum-falling-path-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0931-minimum-falling-path-sum) |
 | [1463-cherry-pickup-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/1463-cherry-pickup-ii) |
@@ -72,4 +74,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/sudeep1425/leetcode_prblms/tree/master/2104-sum-of-subarray-ranges) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
