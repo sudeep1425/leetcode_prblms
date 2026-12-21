@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/sudeep1425/leetcode_prblms/tree/master/0509-fibonacci-number) |
 | [0931-minimum-falling-path-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0931-minimum-falling-path-sum) |
 | [1463-cherry-pickup-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/1463-cherry-pickup-ii) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sudeep1425/leetcode_prblms/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Recursion
 |  |
 | ------- |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sudeep1425/leetcode_prblms/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sudeep1425/leetcode_prblms/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Stack
 |  |
 | ------- |
