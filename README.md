@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/0213-house-robber-ii) |
 | [0416-partition-equal-subset-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0416-partition-equal-subset-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0931-minimum-falling-path-sum) |
+| [1049-last-stone-weight-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/1049-last-stone-weight-ii) |
 | [1463-cherry-pickup-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/1463-cherry-pickup-ii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sudeep1425/leetcode_prblms/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/sudeep1425/leetcode_prblms/tree/master/2104-sum-of-subarray-ranges) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/sudeep1425/leetcode_prblms/tree/master/0509-fibonacci-number) |
 | [0931-minimum-falling-path-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0931-minimum-falling-path-sum) |
+| [1049-last-stone-weight-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/1049-last-stone-weight-ii) |
 | [1463-cherry-pickup-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/1463-cherry-pickup-ii) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sudeep1425/leetcode_prblms/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Recursion
@@ -80,8 +82,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0416-partition-equal-subset-sum) |
+| [1049-last-stone-weight-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0416-partition-equal-subset-sum) |
+| [1049-last-stone-weight-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
