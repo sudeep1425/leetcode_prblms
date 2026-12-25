@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/sudeep1425/leetcode_prblms/tree/master/0070-climbing-stairs) |
 | [0319-bulb-switcher](https://github.com/sudeep1425/leetcode_prblms/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/sudeep1425/leetcode_prblms/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/0672-bulb-switcher-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -120,8 +121,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/sudeep1425/leetcode_prblms/tree/master/0322-coin-change) |
+| [0672-bulb-switcher-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/0672-bulb-switcher-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/sudeep1425/leetcode_prblms/tree/master/0322-coin-change) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
