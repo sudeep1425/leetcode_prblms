@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/sudeep1425/leetcode_prblms/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0494-target-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0931-minimum-falling-path-sum) |
 | [1049-last-stone-weight-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/1049-last-stone-weight-ii) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/sudeep1425/leetcode_prblms/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/sudeep1425/leetcode_prblms/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/sudeep1425/leetcode_prblms/tree/master/0509-fibonacci-number) |
 | [0931-minimum-falling-path-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0931-minimum-falling-path-sum) |
 | [1049-last-stone-weight-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/1049-last-stone-weight-ii) |
@@ -99,11 +101,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0322-coin-change](https://github.com/sudeep1425/leetcode_prblms/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/1049-last-stone-weight-ii) |
 ## Greedy
 |  |
@@ -144,4 +148,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/sudeep1425/leetcode_prblms/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/sudeep1425/leetcode_prblms/tree/master/3894-traffic-signal-color) |
+## Backtracking
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
