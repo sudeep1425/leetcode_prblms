@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/0518-coin-change-ii) |
 | [0931-minimum-falling-path-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0931-minimum-falling-path-sum) |
 | [1049-last-stone-weight-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/1049-last-stone-weight-ii) |
+| [1143-longest-common-subsequence](https://github.com/sudeep1425/leetcode_prblms/tree/master/1143-longest-common-subsequence) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/sudeep1425/leetcode_prblms/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/1463-cherry-pickup-ii) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sudeep1425/leetcode_prblms/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1143-longest-common-subsequence](https://github.com/sudeep1425/leetcode_prblms/tree/master/1143-longest-common-subsequence) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sudeep1425/leetcode_prblms/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sudeep1425/leetcode_prblms/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/sudeep1425/leetcode_prblms/tree/master/2262-total-appeal-of-a-string) |
@@ -161,4 +163,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/sudeep1425/leetcode_prblms/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/sudeep1425/leetcode_prblms/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
