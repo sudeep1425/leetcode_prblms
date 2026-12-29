@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1049-last-stone-weight-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/1049-last-stone-weight-ii) |
 | [1143-longest-common-subsequence](https://github.com/sudeep1425/leetcode_prblms/tree/master/1143-longest-common-subsequence) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/sudeep1425/leetcode_prblms/tree/master/1277-count-square-submatrices-with-all-ones) |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/sudeep1425/leetcode_prblms/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1463-cherry-pickup-ii](https://github.com/sudeep1425/leetcode_prblms/tree/master/1463-cherry-pickup-ii) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sudeep1425/leetcode_prblms/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/sudeep1425/leetcode_prblms/tree/master/2262-total-appeal-of-a-string) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0516-longest-palindromic-subsequence](https://github.com/sudeep1425/leetcode_prblms/tree/master/0516-longest-palindromic-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/sudeep1425/leetcode_prblms/tree/master/1143-longest-common-subsequence) |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/sudeep1425/leetcode_prblms/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sudeep1425/leetcode_prblms/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sudeep1425/leetcode_prblms/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/sudeep1425/leetcode_prblms/tree/master/2262-total-appeal-of-a-string) |
