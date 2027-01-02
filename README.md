@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sudeep1425/leetcode_prblms/tree/master/0001-two-sum) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sudeep1425/leetcode_prblms/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sudeep1425/leetcode_prblms/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/sudeep1425/leetcode_prblms/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sudeep1425/leetcode_prblms/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0583-delete-operation-for-two-strings](https://github.com/sudeep1425/leetcode_prblms/tree/master/0583-delete-operation-for-two-strings) |
 | [1143-longest-common-subsequence](https://github.com/sudeep1425/leetcode_prblms/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/sudeep1425/leetcode_prblms/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sudeep1425/leetcode_prblms/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sudeep1425/leetcode_prblms/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sudeep1425/leetcode_prblms/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sudeep1425/leetcode_prblms/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
